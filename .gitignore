@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (generated)
+data/*.csv
+data/*.parquet
+data/*.json
+
+# Models
+*.pkl
+*.joblib
+*.model
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Outputs (keep figures dir but not content)
+outputs/figures/*.png
+outputs/figures/*.pdf
+outputs/figures/*.svg
+!outputs/figures/.gitkeep
+
+# Env
+.env
+*.env
